@@ -1,0 +1,9 @@
+{
+  "nota": "O catálogo completo (501–599) já vem embutido no código (src/central/catalogo.py); este arquivo é só um recorte de exemplo do formato devolvido por ./bin/ara599 catalogo.",
+  "total": 3,
+  "agentes": [
+    {"numero": 521, "nome": "Saúde Pessoal", "linguagem": "Go", "categoria": "Madrugada · 521–550", "porta": 5210, "url": "http://127.0.0.1:5210"},
+    {"numero": 598, "nome": "Ciência Cidadã", "linguagem": "TypeScript", "categoria": "Leva de terça · 551–598", "porta": 5980, "url": "http://127.0.0.1:5980"},
+    {"numero": 599, "nome": "Central Suprema de Domínios", "linguagem": "Python", "categoria": "Hub final", "porta": 5990, "url": "http://127.0.0.1:5990"}
+  ]
+}
